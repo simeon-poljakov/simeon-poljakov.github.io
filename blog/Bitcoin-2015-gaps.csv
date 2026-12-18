@@ -1,0 +1,4 @@
+case,first_height,last_height,start_unix,end_unix,elapsed_seconds,mean_interval_seconds,raw_difficulty_change_pct,old_nbits,new_nbits,encoded_change_pct
+Bitcoin_Core_test,30240,32255,1261130161,1262152739,1022578,507.48287841,18.28926498,0x1d00ffff,0x1d00d86a,18.28995343
+exact_ten_minute_gaps,,,,,1209000,600,0.04962779,,,
+exact_two_weeks,,,,,1209600,600.29776675,0,,,
